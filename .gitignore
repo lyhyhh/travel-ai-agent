@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+venv/
+myenv/
+env/
+.venv/
+
+# 环境变量
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# 日志
+*.log
+
+# 数据库
+*.db
+*.sqlite3
