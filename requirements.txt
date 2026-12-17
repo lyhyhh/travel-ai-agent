@@ -3,3 +3,4 @@ openai>=2.45
 requests>=2.34
 pillow>=12.0
 python-dotenv>=1.0
+gradio>=5.0
